@@ -12,7 +12,7 @@ In this article, we will discuss the implementation options for Twitter.
 ## Authenitcation Methods {#authenticationmethods}
 
 | Method | Description | Endpoint
-| :------------ | :------------------------------------- | : -----------------------------------------
+| :------------ | :------------------------------------- | : -----------------------------------
 |Application Only| Use this method when the user needs to verify their credentials to access information related to their account. | 'GET oauth/authenticate'
 |Three Legged	| This method requires the user to authorize your app to | 'GET oauth/authorize'
 |`PUT`	| Updates the... 
