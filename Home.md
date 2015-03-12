@@ -6,24 +6,64 @@ OAuth 2.0 is a standard protocol that you must use to secure your app and to val
 In this article, we examine both methods that lets users share information with your applications. 
  
 
-## Authenitcation Methods
+## Authentication Methods
 
 In this section, we will discuss the following methods, found on https://dev.twitter.com/oauth. 
 
 
-1. Application Only - Requires the user to enter their credentials to access personal information
+1. Application User Authentication - Requires the user to enter their credentials to access personal information
 2. Application Only - Your app must request authorization from the user to read data from their profile
 
 
-| Method | Description | Endpoint
-| :------------ | :------------------------------------- | : -----------------------------------
-|Application Only| Use this method when the user needs to verify their credentials to access information related to their account. |'GET oauth/authenticate'
-|Three Legged	| This method requires the user to authorize your app to | 'GET oauth/authorize'
-|`PUT`	| Updates the... 
-|`DELETE`	| Deletes the... 
 
-## End Points {#apiroutes}
-List supported routes for the endpoint - such as
+## Application User Authentication 
+
+You can use the Application user authentication method to authorize the user to do the following: 
+
+- View data
+- Delete data
+- Create data
+- Update data
+
+
+<table markdown="block"><!--- Use HTML to create more complex tables. Note that markdown syntax has been enable in the table for convenience. If you prefer to use straight HTML, delete the markdown=" " attributes in the HTML tags below. Alternately, add the markdown="1" attribute if you want to enable markdown in a specific HTML tag. --->
+  <thead>
+    <tr>
+      <th>Name</th>
+      <th>Description</th>
+      <th>Data Type</th>
+      <th>Valid Values</th>
+  </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>`{userId}`</td>
+        <td>Pearson user ID.
+		<p>And use HTML p (paragraph) tags to create additional paragraphs in cells.</p></td>
+        <td></td>
+        <td>If multiple valid values, create a list, like this one:
+           <ul>
+             <li  markdown="1">`value 1` - Returns truncated URL.</li>
+             <li  markdown="1">`value 1` - Returns full URL.</li>
+           </ul></td>
+    </tr>
+    <tr>
+        <td>`{courseId}`</td>
+        <td>Pearson course ID.</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>`{others}`</td>
+        <td>Add as **many** rows as needed.</td>
+        <td></td>
+        <td></td>
+    </tr>
+</tbody>
+</table>
+
+
+
 
 <code>
 /oauth/authenticate
