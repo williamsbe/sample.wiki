@@ -51,8 +51,8 @@ Endpoint
 </table>
 
 
-## Return Response
-Note code sample below does not reflect the method above. 
+## Code Example
+Note code sample below does not reflect the method above. It is a copy and past from another application. 
 
 <code>
 <java>
@@ -70,8 +70,8 @@ import javax.net.ssl.HttpsURLConnection;
 import org.apache.commons.codec.binary.Base64;
 
 /**
- * Very basic class that demonstrates how to make a Direct Course Launch (DCL) request
- * to the LearningStudio Inbound SSO service for a given user and course section
+ * Code sample
+ * Per your request
  */
 public class InboundSSO {
 
