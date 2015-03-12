@@ -2,7 +2,9 @@
 
 ![Alt text](http://wiki.oauth.net/f/1199123688/oauth_logo_discovery.png) 
 
-OAuth 2.0 is a standard protocol that you must use to secure your app and to validate a user's credentials. A user with a set of valid credentials can send and request information from your app. In addition, users can authorize your app to read and update information on their behalf. For example, when you connect Instagram with Twitter. Twitter can post to Instagram and Instagram can post to Twitter. The exchange of information between the two applications is an example of the OAuth methods available with the Twitter API. 
+OAuth 2.0 is a standard protocol that you must use to secure your app and to validate a user's credentials. 
+
+User with a set of valid credentials can send and request information from your app. In addition, users can authorize your app to read and update information on their behalf. For example, when you connect Instagram with Twitter. Twitter can post to Instagram and Instagram can post to Twitter. The exchange of information between the two applications is an example of the OAuth methods available with the Twitter API. 
 
 
 This article examines the methods required for users to share information with your applications.
