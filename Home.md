@@ -1,4 +1,4 @@
-#Introduction to Twitter OAuth {#overview}
+#Introduction to Twitter OAuth 
 
 OAuth 2.0 is a resource that you can use to authenticate user credentials for your app. Twitter, Facebook, and Yahoo, (Tech Giants), have developed unique OAuth authentication methods that you can use to validate your users with an existing account, registered with the Tech Giants. The difference between OAuth 2.0 and a custom solution from Twitter, Facebook, and Yahoo is implementation and methods. 
 
