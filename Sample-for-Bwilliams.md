@@ -116,6 +116,6 @@ import org.apache.commons.codec.binary.Base64;
             in.close();
             httpConn.disconnect();
         }
-}
+
 </java>
 </code>
