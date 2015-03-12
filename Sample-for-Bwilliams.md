@@ -27,7 +27,6 @@ You can use the Application User Authentication method to authorize users to do 
 - Create data
 - Update data
 
-Endpoint
 
 
 #### Parameters
@@ -69,10 +68,7 @@ import javax.net.ssl.HttpsURLConnection;
 
 import org.apache.commons.codec.binary.Base64;
 
-/**
- * Code sample
- * Per your request
- */
+
 public class InboundSSO {
 
         public static void main ( final String [] args ) throws Exception
