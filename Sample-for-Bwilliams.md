@@ -70,7 +70,6 @@ import org.apache.commons.codec.binary.Base64;
 
 
 public class InboundSSO {
-
         public static void main ( final String [] args ) throws Exception
 	{
             // Setup Variables
