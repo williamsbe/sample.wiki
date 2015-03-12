@@ -1,4 +1,4 @@
-#Introduction to OAuth for Twitter 
+#OAuth for Twitter - A Basic Overview
 
 ![Alt text](http://wiki.oauth.net/f/1199123688/oauth_logo_discovery.png) 
 
