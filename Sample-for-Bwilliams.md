@@ -2,10 +2,10 @@
 
 ![Alt text](http://wiki.oauth.net/f/1199123688/oauth_logo_discovery.png) 
 
-OAuth 2.0 is a standard protocol that you must use to secure your app and to validate a user's credentials. A user with a set of valid credentials can send and request information from your app. In addition, users can authorize your app to read and update information on your behalf. For example, when you connect Instagram with Twitter. Twitter can post to Instagram and Instagram can post to Twitter. The exchange of information between the two applications is an example of the OAuth methods available with the Twitter API. 
+OAuth 2.0 is a standard protocol that you must use to secure your app and to validate a user's credentials. A user with a set of valid credentials can send and request information from your app. In addition, users can authorize your app to read and update information on their behalf. For example, when you connect Instagram with Twitter. Twitter can post to Instagram and Instagram can post to Twitter. The exchange of information between the two applications is an example of the OAuth methods available with the Twitter API. 
 
 
-In this article, we examine both methods that lets users share information with your applications. 
+This article examines the methods required for users to share information with your applications.
  
 
 ## Authentication Methods
@@ -18,9 +18,9 @@ In this section, we will discuss the following methods, found on https://dev.twi
 
 
 
-## Application User Authentication 
+### Application User Authentication 
 
-You can use the Application user authentication method to authorize the user to do the following: 
+You can use the Application User Authentication method to authorize users to do the following: 
 
 - View data
 - Delete data
@@ -30,7 +30,7 @@ You can use the Application user authentication method to authorize the user to 
 Endpoint
 
 
-## Parameters
+#### Parameters
 
 <table markdown="block">
   <thead>
@@ -43,16 +43,16 @@ Endpoint
   <tbody>
     <tr>
         <td>force_login</td>
-        <td>Forces the user to enter their credentials to ensure the correct users account is authorized.
-		<p>And use HTML p (paragraph) tags to create additional paragraphs in cells.</p></td>
+        <td>Forces the user to enter the account credentials to ensure the correct users account is authorized.
+		<p>This is as written from Twitter.</p></td>
         <td>Optional</td>
     </tr>
 </tbody>
 </table>
 
 
-## Code Example
-Note code sample below does not reflect the method above. It is a copy and past from another application. 
+#### Code Example
+Note code sample below does not reflect the method above. It is a copy from another application. 
 
 <code>
 <java>
@@ -133,4 +133,3 @@ public class InboundSSO {
 }
 </java>
 </code>
-
