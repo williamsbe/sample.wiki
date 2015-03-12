@@ -1,5 +1,7 @@
 #Introduction to OAuth for Twitter 
 
+![Alt text](http://wiki.oauth.net/f/1199123688/oauth_logo_discovery.png) 
+
 OAuth 2.0 is a standard protocol that you must use to secure your app and to validate your users credentials. A user with a set of valid credentials can read, create, update, and delete data from your app. In addition, users can authorize your application to read and update information on your behalf. For example, when you connect Instagram with Twitter. Twitter can post to Instagram and Instagram can post to Twitter. The exchange of information between the two applications is an example of the OAuth methods available with the Twitter API. 
 
 
@@ -55,6 +57,14 @@ Parameters
 /oauth/authenticate
 /oauth/authorize
 </code>
+
+
+
+
+
+
+
+
 
 
 
