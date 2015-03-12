@@ -25,39 +25,25 @@ You can use the Application user authentication method to authorize the user to 
 - Create data
 - Update data
 
+Endpoint
 
-<table markdown="block"><!--- Use HTML to create more complex tables. Note that markdown syntax has been enable in the table for convenience. If you prefer to use straight HTML, delete the markdown=" " attributes in the HTML tags below. Alternately, add the markdown="1" attribute if you want to enable markdown in a specific HTML tag. --->
+
+Parameters
+
+<table markdown="block">
   <thead>
     <tr>
       <th>Name</th>
       <th>Description</th>
-      <th>Data Type</th>
-      <th>Valid Values</th>
+      <th>Required</th>
   </tr>
   </thead>
   <tbody>
     <tr>
-        <td>`{userId}`</td>
-        <td>Pearson user ID.
+        <td>force_login</td>
+        <td>Forces the user to enter their credentials to ensure the correct users account is authorized.
 		<p>And use HTML p (paragraph) tags to create additional paragraphs in cells.</p></td>
-        <td></td>
-        <td>If multiple valid values, create a list, like this one:
-           <ul>
-             <li  markdown="1">`value 1` - Returns truncated URL.</li>
-             <li  markdown="1">`value 1` - Returns full URL.</li>
-           </ul></td>
-    </tr>
-    <tr>
-        <td>`{courseId}`</td>
-        <td>Pearson course ID.</td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>`{others}`</td>
-        <td>Add as **many** rows as needed.</td>
-        <td></td>
-        <td></td>
+        <td>Optional</td>
     </tr>
 </tbody>
 </table>
