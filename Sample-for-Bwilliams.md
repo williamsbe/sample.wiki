@@ -53,7 +53,7 @@ You can use the Application User Authentication method to authorize users to do 
 
 
 #### Code Example
-Note code sample below does not reflect the method above. It is a copy from another application. 
+Note the code sample below does not reflect the method above. It is a copy from another application. 
 
 <code>
 <java>
