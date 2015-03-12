@@ -1,15 +1,19 @@
 #Introduction to OAuth for Twitter 
 
-OAuth 2.0 is a resource that you can use to validate your users to read, write, update, and delete data from your app. Twitter, Facebook, and Yahoo have developed unique OAuth methods that you can use to validate a user's credentials or ask your users to grant access to your app. 
-
-The difference between OAuth 2.0 and a custom solution from Twitter, Facebook, and Yahoo is implementation and methods. 
-
-If you implement OAuth 2.0, you must provide the infrastructure, and map methods to specific features and functions of your app. For example, accessing user account or profile information. 
-
-In this article, we will discuss the implementation options for Twitter. 
+OAuth 2.0 is a standard protocol that you must use to secure your app and to validate your users credentials. A user with a set of valid credentials can read, create, update, and delete data from your app. In addition, users can authorize your application to read and update information on your behalf. For example, when you connect Instagram with Twitter. Twitter can post to Instagram and Instagram can post to Twitter. The exchange of information between the two applications is an example of the OAuth methods available with the Twitter API. 
 
 
-## Authenitcation Methods {#authenticationmethods}
+In this article, we examine both methods that lets users share information with your applications. 
+ 
+
+## Authenitcation Methods
+
+In this section, we will discuss the following methods, found on https://dev.twitter.com/oauth. 
+
+
+1. Application Only - Requires the user to enter their credentials to access personal information
+2. Application Only - Your app must request authorization from the user to read data from their profile
+
 
 | Method | Description | Endpoint
 | :------------ | :------------------------------------- | : -----------------------------------
@@ -85,4 +89,3 @@ Request code block
 <code>
 Response code block
 </code>
-
