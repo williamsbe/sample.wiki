@@ -69,16 +69,7 @@ import javax.net.ssl.HttpsURLConnection;
 import org.apache.commons.codec.binary.Base64;
 
 
-public class InboundSSO {
-        public static void main ( final String [] args ) throws Exception
-	{
-            // Setup Variables
-            String clientString= "<client_string>";
-            String systemID = "<system_id>";
-            String sharedSecret = "<shared_secret>";
-            String loginID = "<login_id>";
-            String callNumber = "<call_number>";
-            String host = "https://custom.ws.ecollege.com";
+
 
             // Get the UTC Date Timestamp
             Date now = new Date();
