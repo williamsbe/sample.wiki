@@ -57,20 +57,6 @@ Note the code sample below does not reflect the method above. It is a copy from 
 
 <code>
 <java>
-import java.text.DateFormat;
-import java.text.SimpleDateFormat;
-import java.util.TimeZone;
-import java.util.Date;
-import java.io.*;
-import java.net.*;
-
-import javax.crypto.Mac;
-import javax.crypto.spec.SecretKeySpec;
-import javax.net.ssl.HttpsURLConnection;
-
-import org.apache.commons.codec.binary.Base64;
-
-
 
 
             // Get the UTC Date Timestamp
