@@ -62,9 +62,6 @@ User-Agent: OAuth gem v0.4.4
 Content-Type: application/x-www-form-urlencoded
 Content-Length: 76
 Host: api.twitter.com
-
-## Return Response
-/status=Hello%20Ladies%20%2b%20Gentlemen%2c%20a%20signed%20OAuth%20request%21
 </code>
 
 
